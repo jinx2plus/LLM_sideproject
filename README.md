@@ -1,5 +1,19 @@
 ﻿# HD-Map을 활용한 교통안전개선 LLM 개발
 
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+HD-Map의 사고 노드·링크 정보로 고위험 지점을 선별하고, 여러 대형언어모델(LLM)이 생성한 교통안전 개선안을 비교하는 실험입니다. 저장소에는 실험 스크립트, 노트북, 결과 예시가 포함됩니다.
+
+<a id="english"></a>
+## Project Overview
+
+An experiment that uses HD-map crash nodes and links to identify high-risk locations and compare road-safety improvements suggested by different large language models (LLMs). The repository includes experimental scripts, notebooks, and sample outputs.
+
+---
+
 이 저장소는 HD-Map 기반 교통사고 노드/링크 정보를 활용해 고위험 지점을 선별하고,
 LLM(대형언어모델)으로 사고 다발 구간의 교통안전 개선안을 생성/비교하는 실험 코드와 결과물을 정리한 것입니다.
 
